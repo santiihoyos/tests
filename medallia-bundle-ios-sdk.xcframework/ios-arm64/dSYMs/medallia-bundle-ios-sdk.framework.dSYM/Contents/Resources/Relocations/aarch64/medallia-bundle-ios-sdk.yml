@@ -1,0 +1,7 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/jenkins/Library/Developer/Xcode/DerivedData/medallia-bundle-ios-sdk-argemfnahiqfctaotwazlfsxcycx/Build/Intermediates.noindex/ArchiveIntermediates/medallia-bundle-ios-sdk/InstallationBuildProductsLocation/Library/Frameworks/medallia-bundle-ios-sdk.framework/medallia-bundle-ios-sdk'
+relocations:
+  - { offset: 0x33, size: 0x8, addend: 0x0, symName: _medallia_bundle_ios_sdkVersionString, symObjAddr: 0x0, symBinAddr: 0x5F48, symSize: 0x0 }
+  - { offset: 0x67, size: 0x8, addend: 0x0, symName: _medallia_bundle_ios_sdkVersionNumber, symObjAddr: 0x48, symBinAddr: 0x5F90, symSize: 0x0 }
+...
